@@ -2191,6 +2191,7 @@ Control smart home devices, home network equipment, and automation systems.
 Connect AI agents to industrial equipment, machinery, and operational technology (OT) — telemetry ingestion, monitoring, and control across manufacturing and factory-floor protocols.
 
 - [FoundryNet/forge-mcp](https://github.com/FoundryNet/forge-mcp) 🐍 ☁️ - Industrial machine data for AI agents: 43 tools, 55 vendor packs across 20 verticals, and a 1,044-field canonical schema. Cross-OEM telemetry normalization, prediction, alerts, OEE, safety guardrails, and tamper-evident signed records. Free 30-day trial key. ([Smithery](https://smithery.ai/server/@foundrynet/forge)) [![FoundryNet/forge-mcp MCP server](https://glama.ai/mcp/servers/FoundryNet/forge-mcp/badges/score.svg)](https://glama.ai/mcp/servers/FoundryNet/forge-mcp)
+- [SYMESTIC MCP Server](https://www.symestic.com/en-us/mcp-server) ☁️ - Cloud MES by symestic GmbH (Germany): OEE, downtimes, cycle times, orders, quality defects, scrap costs and alarms. Connects via OPC UA, digital signals or REST API. Works with Microsoft 365 Copilot, Claude, ChatGPT and Gemini. Auth: SYMESTIC account (SSO/MFA). Cloud-hosted MCP.
 
 ### 🧠 <a name="knowledge--memory"></a>Knowledge & Memory
 
@@ -3808,13 +3809,3 @@ https://modelcontextprotocol.io/llms-full.txt
 Now Claude can answer questions about writing MCP servers and how they work
 
 - https://www.reddit.com/r/ClaudeAI/comments/1h3g01r/want_to_ask_claude_about_model_context_protocol/
-
-## Star History
-
-<a href="https://star-history.com/#punkpeye/awesome-mcp-servers&Date">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=punkpeye/awesome-mcp-servers&type=Date" />
- </picture>
-</a>
